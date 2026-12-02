@@ -1,0 +1,37 @@
+<html>
+<head>
+    <title>Smiley</title>
+    <style>
+        canvas{
+            border: 8px solid skyblue;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="smily" height="600" width="600"></canvas>
+    <script>
+        var v= document.getElementById('smily');
+        var ctr=v.getContext('2d');
+        ctr.beginPath();
+        ctr.arc(300,300,130,0,2*Math.PI);
+        ctr.fillStyle="plum";
+        ctr.fill();
+        ctr.beginPath();
+        ctr.arc(245,270,30,0,2*Math.PI);
+        ctr.fillStyle="lightblue";
+        ctr.fill();
+        ctr.beginPath();
+        ctr.arc(355,270,30,0,2*Math.PI);
+        ctr.fillStyle="lightblue";
+        ctr.fill();
+        ctr.beginPath();
+        ctr.arc(300,320,65,0,Math.PI);
+        ctr.fillStyle="lightpink";
+        ctr.fill();
+        ctr.font = "bold 25px Arial";
+        ctr.fillStyle = "deeppink";
+        ctr.fillText("SHAMINI B - 26016698", 140, 520);
+    </script>
+</body>
+</html>
