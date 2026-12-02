@@ -41,7 +41,7 @@ smiley.html
         var ctr=v.getContext('2d');
         ctr.beginPath();
         ctr.arc(300,300,130,0,2*Math.PI);
-        ctr.fillStyle="plum";
+        ctr.fillStyle="red";
         ctr.fill();
         ctr.beginPath();
         ctr.arc(245,270,30,0,2*Math.PI);
@@ -56,7 +56,7 @@ smiley.html
         ctr.fillStyle="lightpink";
         ctr.fill();
         ctr.font = "bold 25px Arial";
-        ctr.fillStyle = "deeppink";
+        ctr.fillStyle = "pink";
         ctr.fillText("SHAMINI B - 26016698", 140, 520);
     </script>
 </body>
@@ -66,8 +66,8 @@ smiley.html
 ```
 
 ## OUTPUT
-![alt text](<Screenshot (223).png>)
-![alt text](<Screenshot (224).png>)
+![alt text](<Screenshot (225).png>) 
+![alt text](<Screenshot (226).png>)
 
 
 
